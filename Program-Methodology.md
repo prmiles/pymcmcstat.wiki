@@ -18,7 +18,7 @@ where
 
 ![SS_q = \sum_{i=1}^n[v_i-f_i(q)]^2](https://latex.codecogs.com/svg.latex?SS_q%20%3D%20%5Csum_%7Bi%3D1%7D%5En%5Bv_i-f_i%28q%29%5D%5E2)
 
-is the sum-of-squares error.  This is the only likelihood function currently available in the [pymcmcstat](https://github.com/prmiles/pymcmcstat/wiki/Home/) package.  In practice this is a reasonable assumption to make for many real world applications, which make [pymcmcstat](https://github.com/prmiles/pymcmcstat/wiki/Home/) still useful for a wide array of scientific and engineering problems.  However, if a more customizable likelihood function is desired, user's are recommended to consider alternative MCMC packages such as [PyMC3](https://github.com/pymc-devs/pymc3).
+is the sum-of-squares error.  This is the only likelihood function currently available in the [pymcmcstat](https://github.com/prmiles/pymcmcstat/wiki/Home/) package.  In practice this is a reasonable assumption to make for many real world applications, which makes [pymcmcstat](https://github.com/prmiles/pymcmcstat/wiki/Home/) still useful for a wide array of scientific and engineering problems.  However, if a more customizable likelihood function is desired, user's are recommended to consider alternative MCMC packages such as [PyMC3](https://github.com/pymc-devs/pymc3).
 
 For more details regarding parameter estimation from a Bayesian perspective, please consider Chapter 8 of the following resource:
 
