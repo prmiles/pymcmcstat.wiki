@@ -22,4 +22,4 @@ is the sum-of-squares error.  This is the only likelihood function currently ava
 
 For more details regarding parameter estimation from a Bayesian perspective, please consider Chapter 8 of the following resource:
 
-- Smith, R. C. (2013). Uncertainty quantification: theory, implementation, and applications (Vol. 12). SIAM.
+- Smith, R. C. (2014). Uncertainty Quantification: Theory, Implementation, and Applications (Vol. 12). SIAM.
