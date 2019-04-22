@@ -54,18 +54,17 @@ Citing pymcmcstat
 
 The latest version of the code, as of August 31, 2018, is 1.6.0.  To cite this version:
 
-Paul Miles. (2018, August 31). prmiles/pymcmcstat: v1.6.0 (Version v1.6.0). Zenodo. http://doi.org/10.5281/zenodo.1407136
+Paul Miles. (2019, April 5). prmiles/pymcmcstat: v1.7.0 (Version v1.7.0). Zenodo. http://doi.org/10.5281/zenodo.2630882
 
 .. code-block:: latex
 
-  @misc{pymcmcstatv1.6.0,
+  @misc{pymcmcstatv1.7.0,
   author       = {Paul Miles},
-  title        = {prmiles/pymcmcstat: v1.6.0},
-  month        = aug,
-  year         = 2018,
-  doi          = {10.5281/zenodo.1407136},
-  url          = {https://doi.org/10.5281/zenodo.1407136}
-  }
+  title        = {prmiles/pymcmcstat: v1.7.0},
+  month        = apr,
+  year         = 2019,
+  doi          = {10.5281/zenodo.2630882},
+  url          = {https://doi.org/10.5281/zenodo.2630882}}
 
 Note, the DOI is specific to the particular version of the code you are using.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_.
 
