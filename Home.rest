@@ -52,7 +52,7 @@ See the `GitHub contributor page <https://github.com/prmiles/pymcmcstat/graphs/c
 Citing pymcmcstat
 =================
 
-The latest version of the code, as of August 31, 2018, is 1.6.0.  To cite this version:
+The latest version of the code, as of April 5, 2019, is 1.7.0.  To cite this version:
 
 Paul Miles. (2019, April 5). prmiles/pymcmcstat: v1.7.0 (Version v1.7.0). Zenodo. http://doi.org/10.5281/zenodo.2630882
 
