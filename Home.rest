@@ -13,7 +13,7 @@ Included in this package is the ability to use different Metropolis based sampli
 
 This package is an adaptation of the MATLAB toolbox `mcmcstat <http://helios.fmi.fi/~lainema/mcmc/>`_.  The user interface is designed to be as similar to the MATLAB version as possible, but this implementation has taken advantage of certain data structure concepts more amenable to Python.  
 
-Note, advanced plotting routines are available in the `mcmcplot <https://prmiles.wordpress.ncsu.edu/codes/python-packages/mcmcplot/>`__ package.  Many plotting features are directly available within `pymcmcstat <https://github.com/prmiles/pymcmcstat/wiki/Home/>`__, but some user's may find `mcmcplot <https://prmiles.wordpress.ncsu.edu/codes/python-packages/mcmcplot/>`__ useful.
+Note, advanced plotting routines are available in the `mcmcplot <https://github.com/prmiles/mcmcplot/wiki>`__ package.  Many plotting features are directly available within `pymcmcstat <https://github.com/prmiles/pymcmcstat/wiki/Home/>`__, but some user's may find `mcmcplot <https://github.com/prmiles/mcmcplot/wiki>`__ useful.
 
 Installation
 ============
@@ -38,6 +38,7 @@ Getting Started
 - `Tutorial notebooks <https://nbviewer.jupyter.org/github/prmiles/pymcmcstat/tree/master/tutorials/index.ipynb>`_
 - `Documentation <http://pymcmcstat.readthedocs.io/>`_
 - `Release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_
+- `Contributing guidelines <https://github.com/prmiles/pymcmcstat/blob/master/CONTRIBUTING.rst>`_
 
 License
 =======
@@ -52,21 +53,22 @@ See the `GitHub contributor page <https://github.com/prmiles/pymcmcstat/graphs/c
 Citing pymcmcstat
 =================
 
-The latest version of the code, as of April 5, 2019, is 1.7.0.  To cite this version:
+The latest version of the code, as of May 3, 2019, is 1.7.1.  To cite this version:
 
-Paul Miles. (2019, April 5). prmiles/pymcmcstat: v1.7.0 (Version v1.7.0). Zenodo. http://doi.org/10.5281/zenodo.2630882
+Paul Miles. (2019, May 3). prmiles/pymcmcstat: v1.7.1 (Version v1.7.1). Zenodo. https://doi.org/10.5281/zenodo.2660145
 
 .. code-block:: latex
 
-  @misc{pymcmcstatv1.7.0,
+  @misc{pymcmcstatv1.7.1,
   author       = {Paul Miles},
-  title        = {prmiles/pymcmcstat: v1.7.0},
-  month        = apr,
+  title        = {prmiles/pymcmcstat: v1.7.1},
+  month        = may,
   year         = 2019,
-  doi          = {10.5281/zenodo.2630882},
-  url          = {https://doi.org/10.5281/zenodo.2630882}}
+  doi          = {10.5281/zenodo.2660145},
+  url          = {https://doi.org/10.5281/zenodo.2660145}
+  }
 
-Note, the DOI is specific to the particular version of the code you are using.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_.
+Note, the DOI is specific to the particular version of the code you are using.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_ or see if the link is available within the `release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_.
 
 Feedback
 ========
