@@ -1,7 +1,7 @@
 `pymcmcstat`
 ============
 
-|docs| |build| |coverage| |license| |zenodo| |pypi| |pyversion|
+|docs| |build| |coverage| |license| |zenodo| |joss| |pypi| |pyversion|
 
 The `pymcmcstat <https://github.com/prmiles/pymcmcstat/wiki/Home/>`__ package is a Python program for running Markov Chain Monte Carlo (MCMC) simulations.  Details regarding the underlying theory for parameter estimation used within `pymcmcstat <https://github.com/prmiles/pymcmcstat/wiki/Home/>`__ can be found on the `Program Methodology <https://github.com/prmiles/pymcmcstat/wiki/Program-Methodology>`__ page.
 Included in this package is the ability to use different Metropolis based sampling techniques:
@@ -53,22 +53,9 @@ See the `GitHub contributor page <https://github.com/prmiles/pymcmcstat/graphs/c
 Citing pymcmcstat
 =================
 
-The latest version of the code, as of May 3, 2019, is 1.7.1.  To cite this version:
+Miles, (2019). pymcmcstat: A Python Package for Bayesian Inference Using Delayed Rejection Adaptive Metropolis. Journal of Open Source Software, 4(38), 1417, https://doi.org/10.21105/joss.01417
 
-Paul Miles. (2019, May 3). prmiles/pymcmcstat: v1.7.1 (Version v1.7.1). Zenodo. https://doi.org/10.5281/zenodo.2660145
-
-.. code-block:: latex
-
-  @misc{pymcmcstatv1.7.1,
-  author       = {Paul Miles},
-  title        = {prmiles/pymcmcstat: v1.7.1},
-  month        = may,
-  year         = 2019,
-  doi          = {10.5281/zenodo.2660145},
-  url          = {https://doi.org/10.5281/zenodo.2660145}
-  }
-
-Note, the DOI is specific to the particular version of the code you are using.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_ or see if the link is available within the `release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_.
+Also, be sure to cite the version of the code you are using by referencing the appropriate `Zenodo archive <https://zenodo.org/badge/latestdoi/107596954>`_.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_ or see if the link is available within the `release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_.
 
 Feedback
 ========
@@ -76,7 +63,12 @@ Feedback
 - `Feature Request <https://github.com/prmiles/pymcmcstat/issues/new?template=feature_request.md>`_
 - `Bug Report <https://github.com/prmiles/pymcmcstat/issues/new?template=bug_report.md>`_
 
-   
+Sponsor
+=======
+This work was sponsored in part by the NNSA Office of Defense Nuclear Nonproliferation R&D through the Consortium for Nonproliferation Enabling Capabilities.
+
+|cnec|
+ 
 .. |docs| image:: https://readthedocs.org/projects/pymcmcstat/badge/?version=latest
     :target: https://pymcmcstat.readthedocs.io/en/latest/?badge=latest
     
@@ -97,3 +89,9 @@ Feedback
     
 .. |pyversion| image:: https://img.shields.io/pypi/pyversions/pymcmcstat.svg
     :target: https://pypi.org/project/pymcmcstat/
+
+.. |cnec| image:: https://raw.githubusercontent.com/prmiles/pymcmcstat/master/doc/cnec-logo.png
+    :target: https://cnec.ncsu.edu/
+
+.. |joss| image:: http://joss.theoj.org/papers/10.21105/joss.01417/status.svg
+    :target: https://doi.org/10.21105/joss.01417
