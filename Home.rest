@@ -35,7 +35,10 @@ You can also clone the repository and run ``python  setup.py install``.
 Getting Started
 ===============
 
-- `Tutorial notebooks <https://nbviewer.jupyter.org/github/prmiles/pymcmcstat/tree/master/tutorials/index.ipynb>`_
+- `Tutorial notebooks <https://github.com/prmiles/pymcmcstat_examples>`_
+
+|binder|  |nbviewer|
+
 - `Documentation <http://pymcmcstat.readthedocs.io/>`_
 - `Release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_
 - `Contributing guidelines <https://github.com/prmiles/pymcmcstat/blob/master/CONTRIBUTING.rst>`_
@@ -95,3 +98,9 @@ This work was sponsored in part by the NNSA Office of Defense Nuclear Nonprolife
 
 .. |joss| image:: http://joss.theoj.org/papers/10.21105/joss.01417/status.svg
     :target: https://doi.org/10.21105/joss.01417
+
+.. |binder| image:: https://mybinder.org/badge_logo.svg
+    :target: https://mybinder.org/v2/gh/prmiles/pymcmcstat_examples/master
+
+.. |nbviewer| image:: https://github.com/jupyter/design/blob/master/logos/Badges/nbviewer_badge.svg
+    :target: https://nbviewer.jupyter.org/github/prmiles/pymcmcstat_examples/blob/master/index.ipynb
