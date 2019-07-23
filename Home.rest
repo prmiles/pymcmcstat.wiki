@@ -23,7 +23,9 @@ This code can be found on the `Github project page <https://github.com/prmiles/p
 ::
 
     pip install pymcmcstat
-    
+
+|pypi|
+
 The master branch on Github typically matches the latest version on the PyPI distribution site.  To install the master branch directly from Github,
 
 ::
@@ -40,6 +42,9 @@ Getting Started
 |binder|  |nbviewer|
 
 - `Documentation <http://pymcmcstat.readthedocs.io/>`_
+
+|docs|
+
 - `Release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_
 - `Contributing guidelines <https://github.com/prmiles/pymcmcstat/blob/master/CONTRIBUTING.rst>`_
 
@@ -47,6 +52,8 @@ License
 =======
 
 `MIT <https://github.com/prmiles/pymcmcstat/blob/master/LICENSE.txt>`_
+
+|license|
 
 Contributors
 ============
@@ -58,7 +65,11 @@ Citing pymcmcstat
 
 Miles, (2019). pymcmcstat: A Python Package for Bayesian Inference Using Delayed Rejection Adaptive Metropolis. Journal of Open Source Software, 4(38), 1417, https://doi.org/10.21105/joss.01417
 
-Also, be sure to cite the version of the code you are using by referencing the appropriate `Zenodo archive <https://zenodo.org/badge/latestdoi/107596954>`_.  To cite older versions of the code, follow the DOI badge above to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_ or see if the link is available within the `release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_.
+|joss|
+
+Also, be sure to cite the version of the code you are using by referencing the appropriate `Zenodo archive <https://zenodo.org/badge/latestdoi/107596954>`_.  Follow the DOI badge to the `Zenodo site <https://zenodo.org/badge/latestdoi/107596954>`_ or see if the link is available within the `release history <https://github.com/prmiles/pymcmcstat/blob/master/CHANGELOG.rst>`_.
+
+|zenodo|
 
 Feedback
 ========
